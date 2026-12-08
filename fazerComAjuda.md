@@ -514,7 +514,7 @@ previsoes = np.clip(previsoes, 0, None)
 print("Mínimo:", previsoes.min(), "Máximo:", previsoes.max())
 ```
 **O que faz:** aplica **exatamente** o mesmo tratamento: tirar o `id`, marcar os inválidos, preencher com os valores do dataset e normalizar com o scaler do dataset. Não se apaga nenhuma linha. O `np.clip` garante que não há consumos negativos.
-**✅ Deves ver:** `(30000, 11)`, um mínimo à volta de 96 e um máximo à volta de 2160.
+**✅ Deves ver:** `(30000, 11)`, um mínimo à volta de 96 e um máximo à volta de 1600–1900.
 
 ### Passo 9.3: Gravar o CSV
 ```python
